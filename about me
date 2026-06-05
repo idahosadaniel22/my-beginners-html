@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>OMO-IDAHOSA OSAKOLOR DANIEL</title>
+    <style>
+        body{
+            background-color: teal;
+            font-family: 'Times New Roman', Times, serif;
+        }
+        h1{
+            color: lightgrey;
+        }
+        img{
+            width: 400px;
+            border-radius: 20px;
+        }
+        form{
+            margin-top: 20px;
+        }
+        input, textarea{
+            width: 100%;
+            padding: 10px;
+            background-color: black;
+            color: beige;
+            border: none;
+        }
+    
+    </style>
+</head>
+<body>
+    <h1>Hi, I'm Omo-idahosa Daniel </h1>
+    <p>My name is Daniel, i am a software engineering student passionate about technology and web development.</p>
+    <p> I enjoy learning programming, building websites and exploring new technology. in my full time i enjoy coding, listening to music and spending time with friends and families.</p>
+
+    <h2>My Hobbies</h2>
+    <ul>
+        <li>Coding</li>
+        <li>Listening to music</li>
+        <li>Playing football</li>
+        <li>Learning new technology</li>
+    </ul>
+
+    <h2>My Picture</h2>
+    <img src="download.jpeg" alt="Me">
+
+    <h2>My Favourite Link</h2>
+    <a href="https://safaribrowser.com" target="_blank">Visit Safari</a>
+
+    <h3>Contact Me</h3>
+    <label>Name:</label>
+    <input type="text" placeholder="Enter your name">
+
+    <label>Email:</label>
+    <input type="email" placeholder="Enter your email">
+
+    <label>Message:</label>
+    <textarea placeholder="Write a Message"></textarea>
+
+    <button type="submit">Send</button>
+</body>
+</html>
